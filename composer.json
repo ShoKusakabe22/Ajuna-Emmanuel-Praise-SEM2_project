@@ -1,0 +1,14 @@
+{
+    "name": "vitora/sem2-dynamic-web",
+    "description": "Vitora Holdings Semester II Dynamic Web Platform",
+    "type": "project",
+    "authors": [
+        {
+            "name": "ShoKusakabe22",
+            "email": "ajunaemmy2002@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.3"
+    }
+}
